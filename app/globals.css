@@ -1,0 +1,565 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* BlendLines uses a quiet editorial palette: warm neutrals, crisp contrast, restrained accents. */
+  --background: oklch(0.985 0.004 85);
+  --foreground: oklch(0.18 0.01 85);
+  --card: oklch(0.994 0.003 85);
+  --card-foreground: oklch(0.18 0.01 85);
+  --popover: oklch(0.994 0.003 85);
+  --popover-foreground: oklch(0.18 0.01 85);
+  --primary: oklch(0.23 0.03 85);
+  --primary-foreground: oklch(0.985 0.004 85);
+  --secondary: oklch(0.954 0.006 85);
+  --secondary-foreground: oklch(0.23 0.02 85);
+  --muted: oklch(0.954 0.006 85);
+  --muted-foreground: oklch(0.51 0.012 85);
+  --accent: oklch(0.948 0.01 85);
+  --accent-foreground: oklch(0.23 0.02 85);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0.004 85);
+  --border: oklch(0.89 0.01 85);
+  --input: oklch(0.89 0.01 85);
+  --ring: oklch(0.52 0.16 23);
+  --brand: oklch(0.52 0.18 23);
+  --brand-foreground: oklch(0.985 0.004 85);
+
+  /* Signal job colors - vivid, high contrast */
+  --chart-1: oklch(0.50 0.22 285);   /* Violet - Personal */
+  --chart-2: oklch(0.52 0.18 225);   /* Sky Blue - Job 1 */
+  --chart-3: oklch(0.50 0.18 158);   /* Emerald - Job 2 */
+  --chart-4: oklch(0.60 0.16 68);    /* Amber - Job 3 */
+  --chart-5: oklch(0.55 0.18 8);     /* Rose - Other */
+  --radius: 0.3125rem; /* Slightly smaller radius for Swiss feel */
+
+  /* Semantic colors for tags and accent use */
+  --tag-personal: var(--chart-1);
+  --tag-job1: var(--chart-2);
+  --tag-job2: var(--chart-3);
+  --tag-job3: var(--chart-4);
+  --tag-other: var(--chart-5);
+  --tag-personal-text: #ffffff;
+  --tag-job1-text: #ffffff;
+  --tag-job2-text: #ffffff;
+  --tag-job3-text: #ffffff;
+  --tag-other-text: #ffffff;
+  --sidebar: oklch(0.992 0.003 85);
+  --sidebar-foreground: oklch(0.18 0.01 85);
+  --sidebar-primary: oklch(0.52 0.18 23);
+  --sidebar-primary-foreground: oklch(0.985 0.004 85);
+  --sidebar-accent: oklch(0.95 0.006 85);
+  --sidebar-accent-foreground: oklch(0.18 0.01 85);
+  --sidebar-border: oklch(0.89 0.01 85);
+  --sidebar-ring: oklch(0.52 0.16 23);
+}
+
+.dark {
+  /* Charcoal dark mode with warm neutrals, avoiding the usual pure-black template. */
+  --background: oklch(0.16 0.008 85);
+  --foreground: oklch(0.96 0.004 85);
+  --card: oklch(0.2 0.008 85);
+  --card-foreground: oklch(0.96 0.004 85);
+  --popover: oklch(0.2 0.008 85);
+  --popover-foreground: oklch(0.96 0.004 85);
+  --primary: oklch(0.96 0.004 85);
+  --primary-foreground: oklch(0.16 0.008 85);
+  --secondary: oklch(0.23 0.008 85);
+  --secondary-foreground: oklch(0.96 0.004 85);
+  --muted: oklch(0.23 0.008 85);
+  --muted-foreground: oklch(0.72 0.008 85);
+  --accent: oklch(0.23 0.008 85);
+  --accent-foreground: oklch(0.96 0.004 85);
+  --destructive: oklch(0.55 0.20 25);
+  --destructive-foreground: oklch(0.96 0.004 85);
+  --border: oklch(0.28 0.008 85);
+  --input: oklch(0.28 0.008 85);
+  --ring: oklch(0.68 0.16 23);
+  --brand: oklch(0.68 0.20 23);
+  --brand-foreground: oklch(0.16 0.008 85);
+
+  /* Signal job colors - vivid on charcoal */
+  --chart-1: oklch(0.65 0.20 285);   /* Violet - Personal */
+  --chart-2: oklch(0.65 0.16 225);   /* Sky Blue - Job 1 */
+  --chart-3: oklch(0.63 0.17 158);   /* Emerald - Job 2 */
+  --chart-4: oklch(0.72 0.15 68);    /* Amber - Job 3 */
+  --chart-5: oklch(0.68 0.17 8);     /* Rose - Other */
+
+  /* Semantic colors for tags */
+  --tag-personal: var(--chart-1);
+  --tag-job1: var(--chart-2);
+  --tag-job2: var(--chart-3);
+  --tag-job3: var(--chart-4);
+  --tag-other: var(--chart-5);
+  --tag-personal-text: #f4f4f5;
+  --tag-job1-text: #f4f4f5;
+  --tag-job2-text: #f4f4f5;
+  --tag-job3-text: #f4f4f5;
+  --tag-other-text: #f4f4f5;
+  --sidebar: oklch(0.18 0.008 85);
+  --sidebar-foreground: oklch(0.96 0.004 85);
+  --sidebar-primary: oklch(0.52 0.18 23);
+  --sidebar-primary-foreground: oklch(0.16 0.008 85);
+  --sidebar-accent: oklch(0.23 0.008 85);
+  --sidebar-accent-foreground: oklch(0.96 0.004 85);
+  --sidebar-border: oklch(0.28 0.008 85);
+  --sidebar-ring: oklch(0.68 0.16 23);
+}
+
+@theme inline {
+  --font-sans: "Avenir Next", "Aptos", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SFMono-Regular", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    background:
+      radial-gradient(circle at top, color-mix(in oklch, var(--brand) 6%, transparent) 0%, transparent 40%),
+      linear-gradient(180deg, color-mix(in oklch, var(--background) 92%, var(--brand) 8%) 0%, var(--background) 100%);
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    min-height: 100dvh;
+  }
+  ::selection {
+    background: color-mix(in oklch, var(--brand) 24%, transparent);
+    color: var(--foreground);
+  }
+}
+
+/* Custom celebration animations */
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100vh) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes celebration-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.celebration-message {
+  animation: celebration-pulse 0.6s ease-in-out 3;
+}
+
+/* Shimmer animation for onboarding */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 3s infinite;
+}
+
+/* Smooth fade and slide in animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-from-right {
+  from {
+    transform: translateX(1rem);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes zoom-in {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-in {
+  animation-duration: 0.3s;
+  animation-fill-mode: both;
+}
+
+.fade-in {
+  animation-name: fade-in;
+}
+
+.slide-in-from-right-4 {
+  animation-name: slide-in-from-right;
+}
+
+.zoom-in {
+  animation-name: zoom-in;
+}
+
+/* Delay utilities */
+.delay-1000 {
+  animation-delay: 1s;
+}
+
+/* Custom scrollbar styling - using theme-aware colors */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted-foreground) transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: var(--muted-foreground);
+  border-radius: 20px;
+  opacity: 0.6;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background-color: var(--foreground);
+  opacity: 0.8;
+}
+
+.scrollbar-thumb-slate-300 {
+  /* Applied via scrollbar-thin */
+}
+
+.scrollbar-track-transparent {
+  /* Applied via scrollbar-thin */
+}
+
+/* Enhanced card completion animation */
+.card-completed {
+  animation: completion-bounce 0.8s ease-out;
+}
+
+@keyframes completion-bounce {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2) rotate(5deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+/* Glowing effect for done column when dragging - using theme colors */
+.done-column-glow {
+  box-shadow: 0 0 20px color-mix(in oklch, var(--chart-3) 30%, transparent);
+}
+
+/* Signal Design - Top Progress Bar */
+.signal-progress-bar {
+  height: 3px;
+  background: oklch(0.94 0 0);
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+}
+
+.signal-progress-bar-fill {
+  height: 100%;
+  background: var(--brand);
+  transition: width 0.3s ease;
+}
+
+/* Signal Design - Bold Grid Lines */
+.signal-grid-line {
+  border-right: 1px solid var(--border);
+}
+
+.signal-grid-line:last-child {
+  border-right: none;
+}
+
+/* Signal Design - Column Header */
+.signal-column-header {
+  padding: 14px 18px 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.surface-quiet {
+  background: color-mix(in oklch, var(--card) 88%, var(--brand) 12%);
+  border: 1px solid var(--border);
+}
+
+.surface-raised {
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 2px color-mix(in oklch, var(--foreground) 8%, transparent);
+}
+
+.chip-neutral {
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+}
+
+.chip-muted {
+  background: color-mix(in oklch, var(--muted) 90%, var(--brand) 10%);
+  color: var(--muted-foreground);
+}
+
+.chip-success {
+  background: color-mix(in oklch, var(--chart-3) 14%, var(--background) 86%);
+  color: color-mix(in oklch, var(--chart-3) 85%, var(--foreground) 15%);
+}
+
+.chip-warning {
+  background: color-mix(in oklch, var(--chart-4) 14%, var(--background) 86%);
+  color: color-mix(in oklch, var(--chart-4) 85%, var(--foreground) 15%);
+}
+
+.chip-danger {
+  background: color-mix(in oklch, var(--destructive) 14%, var(--background) 86%);
+  color: color-mix(in oklch, var(--destructive) 85%, var(--foreground) 15%);
+}
+
+/* Signal Design - Card Left Border */
+.signal-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left-width: 3px;
+  border-radius: 5px;
+  padding: 9px 11px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.signal-card:hover {
+  background: var(--secondary);
+  box-shadow: 0 2px 10px oklch(0 0 0 / 0.05);
+}
+
+/* Minimal design system - using theme-aware colors */
+.bg-surface {
+  background-color: var(--card);
+}
+
+.bg-surface-elevated {
+  background-color: var(--background);
+}
+
+.text-primary {
+  color: var(--foreground);
+}
+
+.text-secondary {
+  color: var(--muted-foreground);
+}
+
+.border-subtle {
+  border-color: var(--border);
+}
+
+.shadow-subtle {
+  box-shadow:
+    0 1px 3px 0 color-mix(in oklch, var(--border) 12%, transparent),
+    0 1px 2px -1px color-mix(in oklch, var(--border) 12%, transparent);
+}
+
+.shadow-elevated {
+  box-shadow:
+    0 4px 6px -1px color-mix(in oklch, var(--border) 12%, transparent),
+    0 2px 4px -2px color-mix(in oklch, var(--border) 12%, transparent);
+}
+
+/* Micro-interactions */
+.transition-micro {
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px -2px color-mix(in oklch, var(--border) 15%, transparent);
+}
+
+/* Tag accent colors - using semantic tokens */
+.tag-personal {
+  border-left-color: var(--tag-personal);
+}
+.tag-job1 {
+  border-left-color: var(--tag-job1);
+}
+.tag-job2 {
+  border-left-color: var(--tag-job2);
+}
+.tag-job3 {
+  border-left-color: var(--tag-job3);
+}
+.tag-other {
+  border-left-color: var(--tag-other);
+}
+
+/* Mobile optimizations */
+@media (max-width: 640px) {
+  .touch-manipulation {
+    touch-action: manipulation;
+  }
+
+  /* Smooth horizontal scrolling without distracting scrollbars */
+  .overflow-x-auto {
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .overflow-x-auto::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Prevent iOS Safari zoom on input focus while keeping legible typography */
+  input:not([type="color"]):not([type="checkbox"]):not([type="radio"]),
+  textarea,
+  select {
+    font-size: 16px;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: color-mix(in oklch, var(--foreground) 8%, transparent);
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-shimmer,
+  .animate-bounce,
+  .animate-pulse,
+  .celebration-message,
+  .card-completed {
+    animation: none !important;
+  }
+}
+
+/* Toast animations */
+@keyframes toastIn {
+  0% {
+    opacity: 0;
+    transform: translateX(100%) scale(0.8) rotateY(-15deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translateX(-10%) scale(1.02) rotateY(5deg);
+  }
+  80% {
+    transform: translateX(5%) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1) rotateY(0);
+  }
+}
+
+@keyframes particle {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x), var(--y)) scale(0);
+  }
+}
+
+@keyframes iconBounce {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.toast-in {
+  animation: toastIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.particle {
+  animation: particle 0.8s ease-out forwards;
+}
+
+.icon-bounce {
+  animation: iconBounce 0.6s ease-in-out;
+}
+
+.shimmer {
+  animation: shimmer 1.5s ease-in-out infinite;
+}
