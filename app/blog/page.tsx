@@ -11,7 +11,7 @@ import { BlogListClient } from "@/components/blog/BlogListClient";
 export const metadata: Metadata = createPageMetadata({
   title: "Blog - Honest Productivity Tips & Freelancer Task Guides",
   description:
-    "No-BS stories and practical guides on freelancer task management, Kanban workflows, client updates, and indie SaaS building from otterolie.",
+    "No-BS stories and practical guides on freelancer task management, Kanban workflows, client updates, and indie SaaS building from Ollie Micek.",
   path: "/blog",
   ogEyebrow: "Blog",
   keywords: [
@@ -34,7 +34,7 @@ export default function BlogPage() {
     <div className="min-h-screen overflow-x-hidden bg-background font-sans text-foreground">
       <BlogSchema
         name="BlendLines Blog"
-        description="Honest takes on managing tasks, freelancer productivity, and indie development from otterolie."
+        description="Honest takes on managing tasks, freelancer productivity, and indie development from Ollie Micek."
         url={absoluteUrl("/blog")}
         feedUrl={absoluteUrl("/rss")}
         posts={BLOG_POSTS}
@@ -88,11 +88,11 @@ export default function BlogPage() {
                   <p className="mx-auto max-w-[50ch] text-sm leading-relaxed opacity-85 sm:text-base lg:mx-0">
                     Follow{" "}
                     <a
-                      href="https://x.com/otterolie"
+                      href="https://x.com/bigols"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="font-bold underline decoration-2 underline-offset-4 hover:opacity-80">
-                      @otterolie
+                      @bigols
                     </a>{" "}
                     for honest indie dev takes and questionable life decisions.
                   </p>

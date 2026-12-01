@@ -144,7 +144,7 @@ export async function notifyClientResponse(params: {
 
   // 2. Fallback: direct Resend REST API
   const fromAddress =
-    process.env.RESEND_FROM_EMAIL || "BlendLines <notifications@blendlines.com>";
+    process.env.RESEND_FROM_EMAIL || "BlendLines <notifications@olliemicek.com>";
 
   try {
     const response = await fetch("https://api.resend.com/emails", {

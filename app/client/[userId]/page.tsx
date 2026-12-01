@@ -556,7 +556,7 @@ export default function ClientPage() {
               </p>
             </div>
             <a
-              href="https://x.com/otterolie"
+              href="https://olliemicek.com/#contact?utm_source=blendlines&utm_page=client"
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 text-sm font-medium bg-[#111] text-[#fff] hover:bg-[#222] rounded transition-colors dark:bg-[#fff] dark:text-[#111] dark:hover:bg-[#f0f0f0]"

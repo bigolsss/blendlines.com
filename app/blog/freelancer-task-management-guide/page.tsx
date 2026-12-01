@@ -19,7 +19,7 @@ export const metadata: Metadata = createPageMetadata({
     "freelance workflow",
   ],
   article: {
-    author: "otterolie",
+    author: "Ollie Micek",
     publishedTime: "2024-08-10T00:00:00Z",
     section: "Freelancing Reality Check",
     tags: ["freelancing", "indie dev", "aussie perspective"],
@@ -38,7 +38,7 @@ export default function FreelancerTaskManagementGuide() {
         headline="The Tracing Paper Era: Task Management For People Who Are Bad At It"
         description="I used to be an architect. Here's how a lost roll of tracing paper and a 3 AM panic led me to build a better way to manage tasks."
         datePublished="2024-08-10T00:00:00Z"
-        author="otterolie"
+        author="Ollie Micek"
         articleSection="Freelancing Reality Check"
         keywords={["freelancer task management", "architecture to programming", "indie developer productivity", "freelance workflow"]}
         url={absoluteUrl("/blog/freelancer-task-management-guide")}
@@ -87,7 +87,7 @@ export default function FreelancerTaskManagementGuide() {
               </p>
 
               <p className="text-base leading-relaxed text-gray-700 mb-8 max-w-[50ch]">
-                G'day! I'm otterolie, and I have stuffed up my fair
+                G'day! I'm Ollie from Tasmania, and I have stuffed up my fair
                 share of freelance projects to know what NOT to do. Here's my
                 brutally honest take on managing tasks without completely losing
                 your mind.
@@ -98,7 +98,7 @@ export default function FreelancerTaskManagementGuide() {
             <div className="flex flex-wrap items-center gap-8 text-xs text-muted-foreground font-medium tracking-[0.05em] uppercase border-t border-gray-900 pt-8 mt-16">
               <div className="flex items-center gap-3">
                 <User className="w-4 h-4" />
-                <span>otterolie</span>
+                <span>Ollie Micek</span>
               </div>
               <div className="flex items-center gap-3">
                 <Calendar className="w-4 h-4" />
@@ -618,11 +618,11 @@ export default function FreelancerTaskManagementGuide() {
                   If you find something broken or have a feature request, hit me
                   up on X at{" "}
                   <a
-                    href="https://x.com/otterolie"
+                    href="https://x.com/bigols"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="underline decoration-2 underline-offset-2 font-bold hover:text-red-500 transition-colors duration-200">
-                    @otterolie
+                    @bigols
                   </a>
                   . I will probably build a proper feedback tool eventually (or
                   more likely, subscribe to one when this thing takes off), but

@@ -21,7 +21,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     date: "2026-12-01",
     dateModified: "2026-12-01",
     readTime: "6 min read",
-    author: "otterolie",
+    author: "Ollie Micek",
     category: "Developer Diary",
     tags: ["indie dev", "UX fixes", "gamification", "mobile"],
     keywords: [
@@ -41,7 +41,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     date: "2026-05-07",
     dateModified: "2026-05-07",
     readTime: "7 min read",
-    author: "otterolie",
+    author: "Ollie Micek",
     category: "Developer Diary",
     tags: ["indie dev", "side project", "SaaS building"],
     keywords: [
@@ -57,11 +57,11 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title:
       "Work Horse or Thinking Horse? The Existential Freelancer Question That Hit Me Over Lunch",
     description:
-      "Hi! I'm otterolie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse.",
+      "Hi! I'm Ollie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse.",
     date: "2024-08-25",
     dateModified: "2024-08-25",
     readTime: "7 min read",
-    author: "otterolie",
+    author: "Ollie Micek",
     category: "Productivity Experiments",
     tags: ["productivity", "work-life balance", "mindset"],
     keywords: [
@@ -81,7 +81,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     date: "2024-08-10",
     dateModified: "2024-08-10",
     readTime: "8 min read",
-    author: "otterolie",
+    author: "Ollie Micek",
     category: "Freelancing Reality Check",
     tags: ["freelancing", "indie dev", "aussie perspective"],
     keywords: [
@@ -99,7 +99,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     date: "2024-08-10",
     dateModified: "2024-08-10",
     readTime: "6 min read",
-    author: "otterolie",
+    author: "Ollie Micek",
     category: "Productivity Experiments",
     tags: ["kanban", "productivity", "self-deprecating"],
     keywords: [

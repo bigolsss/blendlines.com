@@ -238,7 +238,7 @@ export async function GET(request: NextRequest) {
               blendlines.com
             </span>
             <span style={{ color: "#5c5850" }}>·</span>
-            <span>Built by otterolie</span>
+            <span>Built by Ollie Micek</span>
           </div>
           <div
             style={{

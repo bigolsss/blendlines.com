@@ -20,7 +20,7 @@ export const metadata: Metadata = createPageMetadata({
     "freelance productivity tools",
   ],
   article: {
-    author: "otterolie",
+    author: "Ollie Micek",
     publishedTime: "2026-05-07T00:00:00Z",
     section: "Developer Diary",
     tags: ["indie dev", "side project", "SaaS building"],
@@ -39,7 +39,7 @@ export default function BuildingBlendLines() {
         headline="Building BlendLines: The Procrastination Project That Actually Worked"
         description="I started building BlendLines to avoid real work. Now it's a real thing that people use. Here's what that journey looked like."
         datePublished="2026-05-07T00:00:00Z"
-        author="otterolie"
+        author="Ollie Micek"
         articleSection="Developer Diary"
         keywords={["indie developer journey", "side project development", "building a SaaS", "freelance productivity tools"]}
         url={absoluteUrl("/blog/building-blendlines-a-developers-journal")}
@@ -99,7 +99,7 @@ export default function BuildingBlendLines() {
             <div className="flex flex-wrap items-center gap-8 text-xs text-muted-foreground font-medium tracking-[0.05em] uppercase border-t border-gray-900 pt-8 mt-16">
               <div className="flex items-center gap-3">
                 <User className="w-4 h-4" />
-                <span>otterolie</span>
+                <span>Ollie Micek</span>
               </div>
               <div className="flex items-center gap-3">
                 <Calendar className="w-4 h-4" />

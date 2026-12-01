@@ -444,7 +444,7 @@ export default function FeaturesPage() {
             <p className="text-sm text-muted-foreground">
               Want to shape what we build next?{" "}
               <a
-                href="https://x.com/otterolie"
+                href="https://olliemicek.com?utm_source=blendlines&utm_page=features"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-foreground hover:underline underline-offset-4">

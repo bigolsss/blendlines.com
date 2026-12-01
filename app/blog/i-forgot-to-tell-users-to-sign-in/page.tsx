@@ -37,7 +37,7 @@ export const metadata: Metadata = createPageMetadata({
     "indie SaaS lessons",
   ],
   article: {
-    author: "otterolie",
+    author: "Ollie Micek",
     publishedTime: "2026-12-01T00:00:00Z",
     modifiedTime: "2026-12-01T00:00:00Z",
     section: "Developer Diary",
@@ -58,7 +58,7 @@ export default function ForgotToTellUsersToSignInPost() {
         description={POST_DESCRIPTION}
         datePublished="2026-12-01T00:00:00Z"
         dateModified="2026-12-01T00:00:00Z"
-        author="otterolie"
+        author="Ollie Micek"
         articleSection="Developer Diary"
         keywords={[
           "free kanban board for freelancers",
@@ -124,7 +124,7 @@ export default function ForgotToTellUsersToSignInPost() {
             <div className="mt-12 flex flex-wrap items-center gap-6 border-t border-border pt-6 text-xs font-medium uppercase tracking-[0.05em] text-muted-foreground sm:gap-8">
               <div className="flex items-center gap-2.5">
                 <User className="h-4 w-4" />
-                <span>otterolie</span>
+                <span>Ollie Micek</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <Calendar className="h-4 w-4" />
@@ -364,11 +364,11 @@ export default function ForgotToTellUsersToSignInPost() {
                   XP in under two minutes, and if you spot anything else weird,
                   DM me on X at{" "}
                   <a
-                    href="https://x.com/otterolie"
+                    href="https://x.com/bigols"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-semibold text-foreground underline underline-offset-4 hover:text-[var(--brand)]">
-                    @otterolie
+                    @bigols
                   </a>
                   . Apparently bullying me in DMs is the fastest way to get a
                   feature shipped.

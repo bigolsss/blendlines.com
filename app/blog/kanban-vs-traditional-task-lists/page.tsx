@@ -19,7 +19,7 @@ export const metadata: Metadata = createPageMetadata({
     "indie developer workflow",
   ],
   article: {
-    author: "otterolie",
+    author: "Ollie Micek",
     publishedTime: "2024-08-10T00:00:00Z",
     section: "Productivity Experiments",
     tags: ["kanban", "productivity", "self-deprecating"],
@@ -38,7 +38,7 @@ export default function KanbanVsTraditionalLists() {
         headline="97 Tabs and One Big Mess: Why I Finally Gave Up on To-Do Lists"
         description="I've tried every productivity system. Here's why lists failed me and how a simple Kanban board actually kept me sane during a 12-hour coding binge."
         datePublished="2024-08-10T00:00:00Z"
-        author="otterolie"
+        author="Ollie Micek"
         articleSection="Productivity Experiments"
         keywords={["kanban vs todo lists", "freelancer productivity", "WIP limits", "indie developer workflow"]}
         url={absoluteUrl("/blog/kanban-vs-traditional-task-lists")}
@@ -80,7 +80,7 @@ export default function KanbanVsTraditionalLists() {
                 (Why I Finally Gave Up on Traditional To-Do Lists)
               </p>
               <p className="text-base leading-relaxed text-gray-700 mb-8 max-w-[50ch]">
-                G'day! I'm otterolie. I am the kind of person who has 97 tabs open
+                G'day! I'm Ollie. I am the kind of person who has 97 tabs open
                 across three different browsers while eating leftover takeaway
                 for breakfast. Here's why lists failed me.
               </p>
@@ -89,7 +89,7 @@ export default function KanbanVsTraditionalLists() {
             <div className="flex flex-wrap items-center gap-8 text-xs text-muted-foreground font-medium tracking-[0.05em] uppercase border-t border-gray-900 pt-8 mt-16">
               <div className="flex items-center gap-3">
                 <User className="w-4 h-4" />
-                <span>otterolie</span>
+                <span>Ollie Micek</span>
               </div>
               <div className="flex items-center gap-3">
                 <Calendar className="w-4 h-4" />

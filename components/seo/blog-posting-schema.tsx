@@ -46,7 +46,7 @@ export function BlogPostingSchema({
     author: {
       "@type": "Person",
       name: author,
-      url: "https://x.com/otterolie",
+      url: "https://olliemicek.com",
     },
     publisher: {
       "@type": "Organization",

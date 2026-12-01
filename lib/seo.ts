@@ -24,9 +24,9 @@ export const siteConfig = {
     "BlendLines is a free, open-source visual Kanban task board for freelancers, solo developers, and small teams. Manage client work, share live client update portals, break down tasks with AI, and self-host under MIT.",
   shortDescription:
     "A calm, open-source visual task board for freelancers, solo operators, and small teams.",
-  creator: "otterolie",
+  creator: "Ollie Micek",
   githubUrl: "https://github.com/bigolsss/blendlines.com",
-  twitterHandle: "@otterolie",
+  twitterHandle: "@blendlinesapp",
   ogImage: "/og-image.jpg",
   twitterImage: "/twitter-image.jpg",
 };

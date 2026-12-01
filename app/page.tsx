@@ -2245,11 +2245,11 @@ export default function FlowBoard({ demoSet = "indie" }: FlowBoardProps = {}) {
           <div className="flex items-center justify-center gap-1.5 text-xs text-muted-foreground/60">
             <span>free &amp; open source tool by</span>
             <a
-              href="https://x.com/otterolie"
+              href="https://olliemicek.com?utm_source=blendlines"
               target="_blank"
               rel="noopener noreferrer"
               className="font-medium hover:text-foreground/80 transition-colors">
-              otterolie
+              Ollie Micek
             </a>
             <span aria-hidden="true">·</span>
             <a

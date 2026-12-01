@@ -34,8 +34,8 @@ function generateRSS() {
     <description>Honest takes on managing tasks, freelancer productivity, and indie development.</description>
     <language>en-us</language>
     <lastBuildDate>${latestDate}</lastBuildDate>
-    <managingEditor>info@blendlines.com (otterolie)</managingEditor>
-    <webMaster>info@blendlines.com (otterolie)</webMaster>${items}
+    <managingEditor>info@blendlines.com (Ollie Micek)</managingEditor>
+    <webMaster>info@blendlines.com (Ollie Micek)</webMaster>${items}
   </channel>
 </rss>`;
 

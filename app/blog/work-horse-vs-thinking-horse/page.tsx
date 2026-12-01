@@ -12,7 +12,7 @@ export const metadata: Metadata = createPageMetadata({
   title:
     "Work Horse or Thinking Horse? The Existential Freelancer Question That Hit Me Over Lunch",
   description:
-    "Hi! I'm otterolie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse.",
+    "Hi! I'm Ollie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse.",
   path: "/blog/work-horse-vs-thinking-horse",
   type: "article",
   keywords: [
@@ -24,7 +24,7 @@ export const metadata: Metadata = createPageMetadata({
     "freelance struggles",
   ],
   article: {
-    author: "otterolie",
+    author: "Ollie Micek",
     publishedTime: "2024-08-25T00:00:00Z",
     section: "Productivity Experiments",
     tags: ["productivity", "work-life balance", "mindset"],
@@ -41,9 +41,9 @@ export default function WorkHorseThinkingHorse() {
     <div className="min-h-screen bg-background font-sans overflow-x-hidden">
       <BlogPostingSchema
         headline="Work Horse or Thinking Horse? The Existential Freelancer Question That Hit Me Over Lunch"
-        description="Hi! I'm otterolie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse."
+        description="Hi! I'm Ollie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse."
         datePublished="2024-08-25T00:00:00Z"
-        author="otterolie"
+        author="Ollie Micek"
         articleSection="Productivity Experiments"
         keywords={["freelancer productivity", "work life balance", "freelance mindset", "creative work"]}
         url={absoluteUrl("/blog/work-horse-vs-thinking-horse")}
@@ -114,7 +114,7 @@ export default function WorkHorseThinkingHorse() {
             <div className="flex flex-wrap items-center gap-8 text-xs text-muted-foreground font-medium tracking-[0.05em] uppercase border-t border-gray-900 pt-8 mt-16">
               <div className="flex items-center gap-3">
                 <User className="w-4 h-4" />
-                <span>otterolie</span>
+                <span>Ollie Micek</span>
               </div>
               <div className="flex items-center gap-3">
                 <Calendar className="w-4 h-4" />
@@ -406,11 +406,11 @@ export default function WorkHorseThinkingHorse() {
                 <p className="text-base font-medium leading-relaxed text-foreground">
                   Hit me up on X at{" "}
                   <a
-                    href="https://x.com/otterolie"
+                    href="https://x.com/bigols"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="underline decoration-2 underline-offset-2 font-bold hover:text-red-500 transition-colors duration-200">
-                    @otterolie
+                    @bigols
                   </a>
                   . I'd love to hear how other freelancers handle this eternal
                   struggle.
