@@ -1,0 +1,13 @@
+# BlendLines
+
+> Free, open-source visual Kanban task board for freelancers, solo developers, and small teams. Manage client work, share live client update portals, and self-host under MIT.
+
+## Authoritative URL
+
+- [BlendLines](https://blendlines.com/)
+- [Source Code (GitHub)](https://github.com/bigolsss/blendlines.com)
+
+## Colophon
+
+- Created and built by [Ollie Míček](https://olliemicek.com/) (Rotterdam).
+- [Sitemap](https://blendlines.com/sitemap.xml)
