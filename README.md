@@ -2,7 +2,7 @@
 
 A lightweight Kanban task board for freelancers, solo devs, and anyone juggling client work alongside life admin. Built with Next.js, Tailwind, and Supabase.
 
-Live at [blendlines.com](https://blendlines.com) · [Interactive demo](https://blendlines.com/demo)
+Live at [blendlines.com](https://blendlines.com) (opens straight into a live interactive board, no account required)
 
 ![BlendLines board preview](./public/og-image.jpg)
 

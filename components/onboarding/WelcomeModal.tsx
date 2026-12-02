@@ -57,7 +57,7 @@ export function WelcomeModal({
 
             <div className="relative z-10">
               <div
-                className={`mb-5 flex items-center justify-between transition-opacity duration-500 ${
+                className={`mb-5 flex items-center justify-between pr-8 transition-opacity duration-500 ${
                   isVisible ? "opacity-100" : "opacity-0"
                 }`}>
                 <div>
@@ -118,7 +118,7 @@ export function WelcomeModal({
                   type="button"
                   onClick={() => setStep(1)}
                   size="lg"
-                  className="h-11 flex-1 bg-white font-semibold text-[#111] hover:bg-white/90">
+                  className="h-11 w-full bg-white font-semibold text-[#111] hover:bg-white/90 sm:w-auto sm:flex-1">
                   Explore the board
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>

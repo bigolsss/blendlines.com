@@ -110,7 +110,7 @@ export function UserProfile({
         onClick={handleSignIn}
         disabled={isSigningIn}
         data-google-signin-trigger="header"
-        className="inline-flex h-10 items-center gap-2 rounded-full border border-border bg-card px-3.5 text-xs font-semibold text-foreground shadow-sm transition-all hover:border-[var(--brand)] hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60 disabled:opacity-60 sm:px-4 sm:text-sm"
+        className="inline-flex h-10 shrink-0 items-center gap-2 whitespace-nowrap rounded-full border border-border bg-card px-3.5 text-xs font-semibold text-foreground shadow-sm transition-all hover:border-[var(--brand)] hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60 disabled:opacity-60 sm:px-4 sm:text-sm"
         title="Sign in with Google to save your board across devices"
         aria-label="Sign in with Google to save your board">
         {isSigningIn ? (

@@ -19,9 +19,9 @@ function resolveSiteUrl() {
 export const siteConfig = {
   name: "BlendLines",
   url: resolveSiteUrl(),
-  title: "BlendLines - Free Open-Source Visual Task Board for Freelancers & Small Teams",
+  title: "BlendLines - Open-Source Visual Kanban Board for Freelancers",
   description:
-    "BlendLines is a free, open-source visual Kanban task board for freelancers, solo developers, and small teams. Manage client work, share live client update portals, break down tasks with AI, and self-host under MIT.",
+    "Free, open-source visual Kanban board for freelancers and small teams. Organize client work, share live client update links, and self-host under MIT.",
   shortDescription:
     "A calm, open-source visual task board for freelancers, solo operators, and small teams.",
   creator: "Ollie Micek",
