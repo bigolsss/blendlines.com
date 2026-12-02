@@ -130,6 +130,7 @@ const columns: Column[] = [
 
 export default function DemoPage() {
   const [tasks, setTasks] = useState<TaskCard[]>(DEMO_TASKS);
+  const [activeColumn, setActiveColumn] = useState<TaskCard["status_column"]>("tasks");
   const [activeFilters, setActiveFilters] = useState<Set<string | "unassigned">>(
     new Set(["web", "branding", "social"])
   );
@@ -162,26 +163,35 @@ export default function DemoPage() {
     );
   };
 
+  const clientVisibleTasks = tasks.filter((t) => t.client_visible);
+  const clientDone = clientVisibleTasks.filter((t) => t.status_column === "done");
+  const clientDoing = clientVisibleTasks.filter((t) => t.status_column === "doing");
+  const clientWaiting = clientVisibleTasks.filter((t) => t.status_column === "waiting");
+
   return (
-    <div className="min-h-screen bg-surface">
+    <div className="min-h-screen bg-surface overflow-x-clip">
       {/* Demo Header */}
       <header className="border-b border-border bg-background/80 backdrop-blur-sm sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <div className="font-black text-xl tracking-tight">
+        <div className="max-w-7xl mx-auto px-3 sm:px-4 py-3 sm:py-4 flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+            <div className="font-black text-lg sm:text-xl tracking-tight shrink-0">
               <span className="text-foreground">Blend</span>
               <span className="text-orange-500">Lines</span>
             </div>
-            <span className="text-xs bg-orange-500/10 text-orange-600 dark:text-orange-400 px-2 py-1 rounded-full font-medium">
-              Demo Mode
+            <span className="text-[11px] sm:text-xs bg-orange-500/10 text-orange-600 dark:text-orange-400 px-2 py-0.5 sm:py-1 rounded-full font-medium shrink-0">
+              <span className="sm:hidden">Demo</span>
+              <span className="hidden sm:inline">Demo Mode</span>
             </span>
           </div>
-          <div className="flex items-center gap-3">
-            <Button asChild variant="outline" size="sm">
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            <Button asChild variant="outline" size="sm" className="px-2.5 sm:px-3">
               <Link href="/login">Sign In</Link>
             </Button>
-            <Button asChild size="sm">
-              <Link href="/">Create Free Board</Link>
+            <Button asChild size="sm" className="px-2.5 sm:px-3">
+              <Link href="/">
+                <span className="sm:hidden">Start Free</span>
+                <span className="hidden sm:inline">Create Free Board</span>
+              </Link>
             </Button>
           </div>
         </div>
@@ -189,20 +199,20 @@ export default function DemoPage() {
 
       {/* Demo Banner */}
       <div className="bg-orange-500/10 border-b border-orange-500/20">
-        <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <div className="flex items-center gap-2 text-sm text-orange-700 dark:text-orange-300">
-            <Play className="w-4 h-4" />
+        <div className="max-w-7xl mx-auto px-3 sm:px-4 py-2.5 sm:py-3 flex items-center justify-between">
+          <div className="flex items-start sm:items-center gap-2 text-xs sm:text-sm text-orange-700 dark:text-orange-300">
+            <Play className="w-4 h-4 shrink-0 mt-0.5 sm:mt-0" />
             <span>
-              <strong>Try it out!</strong> This is a sample board. Try moving tasks between columns or clicking on client request cards.
+              <strong>Try it out!</strong> Sample board. Move tasks between columns and watch the client view below update live.
             </span>
           </div>
         </div>
       </div>
 
       {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-4 py-6">
+      <main className="max-w-7xl mx-auto px-3 sm:px-4 py-5 sm:py-6">
         {/* Tag Filters */}
-        <div className="flex flex-wrap gap-2 mb-6">
+        <div className="flex flex-wrap gap-2 mb-4 sm:mb-6">
           {Object.entries(DEMO_TAG_CONFIG).map(([key, config]) => (
             <button
               key={key}
@@ -217,7 +227,7 @@ export default function DemoPage() {
                   return newFilters;
                 });
               }}
-              className={`px-3 py-1.5 rounded-full text-sm font-medium transition-all ${
+              className={`px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all ${
                 activeFilters.has(key)
                   ? "text-white"
                   : "bg-muted text-muted-foreground hover:bg-muted/80"
@@ -233,14 +243,46 @@ export default function DemoPage() {
           ))}
         </div>
 
+        {/* Sticky Mobile Column Switcher */}
+        <div className="md:hidden sticky top-[57px] z-40 -mx-3 px-3 py-2 mb-4 bg-surface/95 backdrop-blur-sm border-y border-border">
+          <div className="grid grid-cols-4 gap-1.5" role="tablist" aria-label="Board columns">
+            {columns.map((column) => {
+              const count = getColumnCards(column.id).length;
+              const isActive = activeColumn === column.id;
+              const shortLabel =
+                column.id === "waiting" ? "Waiting" : column.id === "doing" ? "Active" : column.title;
+              return (
+                <button
+                  key={column.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  onClick={() => setActiveColumn(column.id)}
+                  className={`flex flex-col items-center justify-center rounded-md px-1.5 py-2 text-xs font-medium transition-colors min-h-[44px] ${
+                    isActive
+                      ? "bg-foreground text-background"
+                      : "bg-background text-muted-foreground border border-border"
+                  }`}
+                >
+                  <span className="truncate max-w-full">{shortLabel}</span>
+                  <span className={`text-[10px] tabular-nums ${isActive ? "opacity-80" : "opacity-60"}`}>
+                    {count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
         {/* Board */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           {columns.map((column) => {
             const columnTasks = getColumnCards(column.id);
+            const mobileHidden = activeColumn !== column.id ? "hidden md:block" : "";
             return (
               <div
                 key={column.id}
-                className="bg-background rounded-lg border border-border"
+                className={`bg-background rounded-lg border border-border ${mobileHidden}`}
               >
                 <div className="p-3 border-b border-border flex items-center justify-between">
                   <h3 className="font-semibold text-sm">{column.title}</h3>
@@ -284,7 +326,7 @@ export default function DemoPage() {
                         <button
                           type="button"
                           onClick={() => handleAdvanceTask(task.id)}
-                          className="ml-auto inline-flex h-7 items-center gap-1 rounded-md border border-border bg-secondary/70 px-2 text-xs font-medium text-foreground transition-colors hover:bg-secondary"
+                          className="ml-auto inline-flex h-8 sm:h-7 items-center gap-1 rounded-md border border-border bg-secondary/70 px-2.5 sm:px-2 text-xs font-medium text-foreground transition-colors hover:bg-secondary"
                           title="Move to next column">
                           <span>Move</span>
                           <ArrowRight className="h-3 w-3" />
@@ -292,6 +334,11 @@ export default function DemoPage() {
                       </div>
                     </div>
                   ))}
+                  {columnTasks.length === 0 && (
+                    <p className="text-xs text-muted-foreground text-center py-8">
+                      No tasks in {column.title.toLowerCase()}
+                    </p>
+                  )}
                 </div>
               </div>
             );
@@ -299,39 +346,43 @@ export default function DemoPage() {
         </div>
 
         {/* Client Update Preview */}
-        <div className="mt-12 p-6 bg-muted/30 rounded-xl border border-dashed border-border">
-          <h3 className="font-semibold text-lg mb-4 flex items-center gap-2">
+        <div className="mt-10 sm:mt-12 p-4 sm:p-6 bg-muted/30 rounded-xl border border-dashed border-border">
+          <h3 className="font-semibold text-base sm:text-lg mb-4 flex items-center gap-2">
             <Share2 className="w-5 h-5" />
-            What your clients see
+            What your clients see (live)
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div className="bg-background p-4 rounded-lg border">
               <div className="flex items-center gap-2 mb-2">
                 <CheckCircle2 className="w-4 h-4 text-green-500" />
-                <span className="text-sm font-medium">Completed (2)</span>
+                <span className="text-sm font-medium">Completed ({clientDone.length})</span>
               </div>
               <ul className="text-sm text-muted-foreground space-y-1">
-                <li>Homepage wireframe complete</li>
-                <li>Client approved color palette</li>
+                {clientDone.length > 0 ? clientDone.map((t) => (
+                  <li key={t.id}>{t.content}</li>
+                )) : <li>None yet</li>}
               </ul>
             </div>
             <div className="bg-background p-4 rounded-lg border">
               <div className="flex items-center gap-2 mb-2">
                 <Clock className="w-4 h-4 text-amber-500" />
-                <span className="text-sm font-medium">In Progress (1)</span>
+                <span className="text-sm font-medium">In Progress ({clientDoing.length})</span>
               </div>
               <ul className="text-sm text-muted-foreground space-y-1">
-                <li>Mobile layouts in progress</li>
+                {clientDoing.length > 0 ? clientDoing.map((t) => (
+                  <li key={t.id}>{t.content}</li>
+                )) : <li>None right now</li>}
               </ul>
             </div>
             <div className="bg-background p-4 rounded-lg border border-amber-200 bg-amber-50/50 dark:border-amber-800/50 dark:bg-amber-950/20">
               <div className="flex items-center gap-2 mb-2">
                 <MessageSquare className="w-4 h-4 text-amber-500" />
-                <span className="text-sm font-medium">Your Input Needed (2)</span>
+                <span className="text-sm font-medium">Your Input Needed ({clientWaiting.length})</span>
               </div>
               <ul className="text-sm space-y-1">
-                <li className="text-amber-700 dark:text-amber-300">Logo concepts - review needed</li>
-                <li className="text-amber-700 dark:text-amber-300">About page copy - send text</li>
+                {clientWaiting.length > 0 ? clientWaiting.map((t) => (
+                  <li key={t.id} className="text-amber-700 dark:text-amber-300">{t.content}</li>
+                )) : <li className="text-muted-foreground">All caught up</li>}
               </ul>
             </div>
           </div>
