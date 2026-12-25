@@ -32,3 +32,8 @@ next-env.d.ts
 
 # supabase local temp
 supabase/.temp/
+
+# Running build and rollback copy (see deploy.sh on the server)
+/live/
+/live.prev/
+/live.failed/

@@ -6,7 +6,7 @@ import tsParser from "@typescript-eslint/parser"
 
 export default [
   {
-    ignores: ["node_modules/**", ".next/**", "*.config.*"],
+    ignores: ["node_modules/**", ".next/**", "live/**", "live.prev/**", "*.config.*"],
   },
   {
     files: ["**/*.{ts,tsx}"],
