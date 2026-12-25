@@ -9,7 +9,7 @@ BlendLines builds with Next.js `output: 'standalone'`, so it runs either on Verc
 3. Run [`supabase/tasks_schema.sql`](../supabase/tasks_schema.sql) in your Supabase SQL Editor.
 4. Add `https://<your-domain>/auth/callback` to Supabase Auth Redirect URLs.
 
-## Linux VPS (PM2 + nginx)
+## Linux VPS (systemd + nginx)
 
 First time setup:
 
@@ -22,24 +22,39 @@ chmod 600 .env
 
 pnpm install --frozen-lockfile
 pnpm build
-set -a && source .env && set +a
-pm2 start ecosystem.config.js
-pm2 save
+cp -r public .next/standalone/
+cp -r .next/static .next/standalone/.next/
+mv .next/standalone live
+```
+
+Then create `/etc/systemd/system/blendlines.service` and run `sudo systemctl enable --now blendlines`:
+
+```ini
+[Unit]
+Description=BlendLines
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=www-data
+WorkingDirectory=/var/www/blended-lines/live
+EnvironmentFile=-/var/www/blended-lines/.env
+Environment=NODE_ENV=production PORT=3007 HOSTNAME=127.0.0.1
+ExecStart=/usr/bin/node --max-old-space-size=192 server.js
+Restart=always
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target
 ```
 
 There's a sample nginx config in [`nginx.conf`](../nginx.conf) (swap in your domain and SSL paths).
 
-For updates, run [`scripts/deploy.sh`](../scripts/deploy.sh):
-
-```bash
-cd /var/www/blended-lines && ./scripts/deploy.sh
-```
-
-It pulls `main`, installs with `--frozen-lockfile`, runs `pnpm build`, refreshes `.next/standalone/.next/static` and `public` (so nginx never serves stale bundles), reloads PM2 with `--update-env`, and clears the nginx cache.
+On ponky, update with [`scripts/deploy.sh`](../scripts/deploy.sh). It pulls `main`, builds while the current site stays up, swaps the new build into `live/`, checks that pages and assets load, and restores the previous build if they do not.
 
 ### Memory settings
 
-[`ecosystem.config.js`](../ecosystem.config.js) is tuned for a small VPS (`--max-old-space-size=150`, `max_memory_restart: "200M"`). Bump those if you have 1 GB+ RAM.
+The unit above is tuned for a small VPS (`--max-old-space-size=192`, `MemoryMax=256M`). Raise both if you have RAM to spare.
 
 ### Client reply email alerts (optional)
 

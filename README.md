@@ -71,7 +71,7 @@ pnpm keep-alive   # ping supabase so free-tier projects don't pause
 
 ## Self-hosting
 
-BlendLines uses Next.js `output: 'standalone'`. Works out of the box on Vercel, or on a small Linux VPS with PM2 + nginx. Notes for both are in [`docs/DEPLOYMENT.md`](./docs/DEPLOYMENT.md).
+BlendLines uses Next.js `output: 'standalone'`. Works out of the box on Vercel, or on a small Linux VPS with systemd + nginx. Notes for both are in [`docs/DEPLOYMENT.md`](./docs/DEPLOYMENT.md).
 
 ## Contributing / Bugs
 
