@@ -49,6 +49,9 @@ type SlugPageProps = {
   }>;
 };
 
+// 404 unknown slugs instead of caching a page for each one
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return Object.keys(VALID_SLUGS).map((slug) => ({ slug }));
 }
