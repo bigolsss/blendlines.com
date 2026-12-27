@@ -26,6 +26,11 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
+      {
+        source: '/&',
+        destination: '/',
+        permanent: true,
+      },
     ]
   },
   async headers() {
@@ -48,9 +53,16 @@ const nextConfig = {
         ],
       },
       {
+        source: '/og',
+        headers: [
+          { key: 'X-Robots-Tag', value: 'noindex' },
+        ],
+      },
+      {
         source: '/sitemap.xml',
         headers: [
           { key: 'Cache-Control', value: 'no-cache' },
+          { key: 'X-Robots-Tag', value: 'noindex' },
         ],
       },
       {
