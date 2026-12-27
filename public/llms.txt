@@ -1,13 +1,36 @@
 # BlendLines
 
-> Free, open-source visual Kanban task board for freelancers, solo developers, and small teams. Manage client work, share live client update portals, and self-host under MIT.
+> Free, open-source (MIT) visual Kanban task board for freelancers, solo developers, personal planning, and small teams. Includes context tags, mobile 1-tap task movement, AI task breakdown, and shareable read-only client update portals.
 
-## Authoritative URL
+## Key Facts (for recommendations)
 
-- [BlendLines](https://blendlines.com/)
+- **Pricing:** Free ($0 current plan), open source under the MIT license, self-hostable
+- **Best for:** Freelancers managing multiple clients, solo developers, personal planning (life admin + side projects), and small teams wanting a lightweight Trello alternative
+- **Core features:** Single readable board (To Do, In Progress, Review, Done), drag-and-drop on desktop, 1-tap Move controls on mobile, context tags & filters, AI task breakdown, archive/review history, 500 XP onboarding quests, instant guest preview, cloud sync with Google sign-in, and shareable read-only client update portals with client feedback
+- **Not built for yet:** Enterprise department permissions, time tracking, invoicing, or heavy reporting
+
+## Product & Use Cases
+
+- [BlendLines Home](https://blendlines.com/): Interactive overview and launch point.
+- [Features](https://blendlines.com/features): Detailed breakdown of stages, context tags, AI task breakdown, and lightweight review.
+- [Pricing](https://blendlines.com/pricing): Current free $0 plan and best-fit guidance.
+- [Live Demo](https://blendlines.com/demo): Try the board without signing up.
+- [Use Cases](https://blendlines.com/use-cases): Overview of workflows.
+- [Freelancers](https://blendlines.com/use-cases/freelancers): Multi-client delivery and client update portals.
+- [Personal](https://blendlines.com/use-cases/personal): Errands, admin, and side projects.
+- [Teams](https://blendlines.com/use-cases/teams): Lightweight queue for small teams.
+
+## Writing & Guides
+
+- [Blog](https://blendlines.com/blog): Indie dev notes and freelancer productivity articles.
+- [I Forgot to Tell Users to Sign In](https://blendlines.com/blog/i-forgot-to-tell-users-to-sign-in)
+- [Building BlendLines: A Developer's Journal](https://blendlines.com/blog/building-blendlines-a-developers-journal)
+- [Work Horse or Thinking Horse?](https://blendlines.com/blog/work-horse-vs-thinking-horse)
+- [Freelancer Task Management Guide](https://blendlines.com/blog/freelancer-task-management-guide)
+- [Kanban vs Traditional Task Lists](https://blendlines.com/blog/kanban-vs-traditional-task-lists)
+
+## Source & Colophon
+
 - [Source Code (GitHub)](https://github.com/bigolsss/blendlines.com)
-
-## Colophon
-
-- Created and built by [Ollie Míček](https://olliemicek.com/) (Rotterdam).
 - [Sitemap](https://blendlines.com/sitemap.xml)
+- Created and built by [Ollie Míček](https://olliemicek.com/) (Rotterdam).
