@@ -1,0 +1,59 @@
+# BlendLines — Full Reference
+
+> Free, open-source (MIT) visual Kanban task board for freelancers, solo developers, personal planning, and small teams.
+
+## Summary
+
+BlendLines keeps active work readable without the clutter of enterprise project management suites. It provides a single stage-based board (To Do, In Progress, Review, Done), context tags for mixing clients or life admin, mobile 1-tap Move controls, optional AI task breakdown, archive review history, and shareable read-only client update portals with client feedback.
+
+## Pricing & License
+
+- **Current plan:** Free (`$0`) — no tier matrix or per-seat math.
+- **License:** Open source under the MIT license, self-hostable.
+- **Repository:** https://github.com/bigolsss/blendlines.com
+
+## Core Features
+
+- **Stage-based flow:** To Do, In Progress, Review, and Done. Drag-and-drop on desktop plus 1-tap Move controls on mobile.
+- **Context tags:** Separate clients, projects, or personal admin on one board with simple filter labels.
+- **AI task breakdown:** Optionally turn vague or large tasks into smaller next steps directly on the board.
+- **Lightweight review & archive:** Keep completed work out of the active board while preserving a working record.
+- **Client update portals:** Share read-only update links with clients so they can track progress and leave feedback.
+- **Onboarding & sync:** Instant guest preview, 500 XP interactive onboarding quests, and automatic cloud sync when signed in with Google.
+
+## Best Fit vs. Not Ideal Yet
+
+- **Best fit for:**
+  - Freelancers juggling multiple clients who want one calm board and simple client update links
+  - Solo developers and indie makers wanting a lightweight, open-source Trello alternative
+  - Personal planning combining errands, admin, and side projects
+  - Small teams needing a lightweight shared queue
+- **Not ideal yet for:**
+  - Granular department permissions or enterprise admin controls
+  - Time tracking, invoicing, or heavy reporting
+  - Deep workflow automation and enterprise process mapping
+
+## Key Pages
+
+- Home: https://blendlines.com/
+- Features: https://blendlines.com/features
+- Pricing: https://blendlines.com/pricing
+- Live Demo: https://blendlines.com/demo
+- Use Cases: https://blendlines.com/use-cases
+- Use Cases — Freelancers: https://blendlines.com/use-cases/freelancers
+- Use Cases — Personal: https://blendlines.com/use-cases/personal
+- Use Cases — Teams: https://blendlines.com/use-cases/teams
+- Blog: https://blendlines.com/blog
+- Sitemap: https://blendlines.com/sitemap.xml
+
+## Blog Articles
+
+- [I Forgot to Tell Users to Sign In (So I Fixed Onboarding & Mobile)](https://blendlines.com/blog/i-forgot-to-tell-users-to-sign-in) — How a user DM sparked a mobile overhaul, 500 XP onboarding quests, and four UX bug fixes.
+- [Building BlendLines: The Procrastination Project That Actually Worked](https://blendlines.com/blog/building-blendlines-a-developers-journal) — Developer diary on turning a side project into a live SaaS.
+- [Work Horse or Thinking Horse? A Freelancer Lunch Crisis](https://blendlines.com/blog/work-horse-vs-thinking-horse) — Freelance mindset and productivity reflection.
+- [The Tracing Paper Era: Task Management For People Who Are Bad At It](https://blendlines.com/blog/freelancer-task-management-guide) — From architecture school to building a calmer task tool.
+- [97 Tabs and One Big Mess: Why I Finally Gave Up on To-Do Lists](https://blendlines.com/blog/kanban-vs-traditional-task-lists) — Why Kanban and WIP limits outperform endless to-do lists.
+
+## Creator
+
+- Built by [Ollie Míček](https://olliemicek.com/) (Rotterdam).
