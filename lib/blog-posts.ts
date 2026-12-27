@@ -15,9 +15,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: "i-forgot-to-tell-users-to-sign-in",
     title:
-      "Someone Messaged Me Because They Lost Their Tasks (So I Gamified Onboarding and Fixed Mobile)",
+      "I Forgot to Tell Users to Sign In (So I Fixed Onboarding & Mobile)",
     description:
-      "A real user DM'd me because they had no idea you needed to sign in with Google to save tasks on BlendLines. Here's how one awkward message triggered a full mobile overhaul, 500 XP onboarding quests, and a few embarrassing bug fixes.",
+      "A user DM'd me after losing tasks because they didn't know to sign in with Google. How one message sparked a mobile overhaul, 500 XP quests, and four UX bug fixes.",
     date: "2026-12-01",
     dateModified: "2026-12-01",
     readTime: "6 min read",
@@ -55,7 +55,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: "work-horse-vs-thinking-horse",
     title:
-      "Work Horse or Thinking Horse? The Existential Freelancer Question That Hit Me Over Lunch",
+      "Work Horse or Thinking Horse? A Freelancer Lunch Crisis",
     description:
       "Hi! I'm Ollie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse.",
     date: "2024-08-25",

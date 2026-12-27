@@ -10,7 +10,7 @@ import { BreadcrumbSchema } from "@/components/seo/breadcrumb-schema";
 
 export const metadata: Metadata = createPageMetadata({
   title:
-    "Work Horse or Thinking Horse? The Existential Freelancer Question That Hit Me Over Lunch",
+    "Work Horse or Thinking Horse? A Freelancer Lunch Crisis",
   description:
     "Hi! I'm Ollie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse.",
   path: "/blog/work-horse-vs-thinking-horse",
@@ -40,7 +40,7 @@ export default function WorkHorseThinkingHorse() {
   return (
     <div className="min-h-screen bg-background font-sans overflow-x-hidden">
       <BlogPostingSchema
-        headline="Work Horse or Thinking Horse? The Existential Freelancer Question That Hit Me Over Lunch"
+        headline="Work Horse or Thinking Horse? A Freelancer Lunch Crisis"
         description="Hi! I'm Ollie, and I just had an existential crisis over a toasted cheese sandwich. Here's what I learned about being a work horse trying to think like a thinking horse."
         datePublished="2024-08-25T00:00:00Z"
         author="Ollie Micek"

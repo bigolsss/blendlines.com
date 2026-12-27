@@ -19,9 +19,9 @@ import { absoluteUrl, createPageMetadata } from "@/lib/seo";
 
 const POST_PATH = "/blog/i-forgot-to-tell-users-to-sign-in";
 const POST_TITLE =
-  "Someone Messaged Me Because They Lost Their Tasks (So I Gamified Onboarding and Fixed Mobile)";
+  "I Forgot to Tell Users to Sign In (So I Fixed Onboarding & Mobile)";
 const POST_DESCRIPTION =
-  "A real user DM'd me because they had no idea you needed to sign in with Google to save tasks on BlendLines. Here's how one awkward message triggered a full mobile overhaul, 500 XP onboarding quests, and a few embarrassing bug fixes.";
+  "A user DM'd me after losing tasks because they didn't know to sign in with Google. How one message sparked a mobile overhaul, 500 XP quests, and four UX bug fixes.";
 
 export const metadata: Metadata = createPageMetadata({
   title: POST_TITLE,
